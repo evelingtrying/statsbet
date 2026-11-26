@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: statsbet
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: STATSBET_PASSWORD
+        sync: false

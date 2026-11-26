@@ -1,0 +1,11 @@
+*.db
+*.db-*
+*.sqlite*
+*.env
+.env*
+__pycache__/
+*.png
+*.jpg
+*.jpeg
+*.zip
+*backup*.json
